@@ -1,0 +1,62 @@
+/* On agrandit tout pour que ce ne soit pas "petit" */
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #f0f2f5;
+color: #333;
+line-height: 1.8; /* Donne beaucoup d'air entre les lignes */
+margin: 0;
+padding: 40px; /* Plus d'espace sur les côtés de l'écran */
+}
+
+section {
+max-width: 1000px; /* Le site sera plus large */
+margin: 40px auto; /* Plus d'espace entre les blocs */
+padding: 20px; /* Plus d'espace à l'intérieur des blocs */
+background: white;
+border-radius: 20px; /* Des coins plus arrondis et modernes */
+box-shadow: 0 15px 35px rgba(0,0,0,0.1); /* Une ombre plus forte */
+border-top: 10px solid #FF7900; /* Une grosse barre orange en haut */
+}
+
+h1 {
+font-size: 3rem; /* Titre très grand */
+color: #002D5B;
+text-align: center;
+}
+
+h2 {
+font-size: 2rem;
+color: #002D5B;
+border-bottom: 2px solid #FF7900;
+display: inline-block;
+padding-bottom: 10px;
+}
+
+p {
+font-size: 1.3rem; /* Texte plus gros pour une lecture facile */
+}
+
+button {
+display: block;
+width: 100%; /* Le bouton prend toute la largeur du bloc */
+max-width: 300px;
+margin: 30px auto;
+background-color: #FF7900;
+color: white;
+border: none;
+padding: 20px;
+font-size: 1.2rem;
+font-weight: bold;
+border-radius: 10px;
+cursor: pointer;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    color:#FF7900;
+    display: block;
+    margin-bottom: 20px;
+}
+.logo span{
+    color: #002D5B;
+} 
